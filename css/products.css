@@ -5,13 +5,22 @@
 }
 
 .products-list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 18px;
+  row-gap: 24px;
 }
 
 .products-item {
+  width: calc((100% - 18px * 3) / 4);
   background-color: #fff;
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  border-radius: 16px;
+  padding: 32px 20px;
 }
 
 .products-pic {
+  margin-bottom: 8px;
 }
 
 .products-name {
@@ -20,9 +29,11 @@
   line-height: 1.33;
   text-align: center;
   text-transform: uppercase;
+  margin-bottom: 2px;
 }
 
 .products-type {
+  margin-bottom: 18px;
   font-size: 12px;
   line-height: 1.17;
   text-align: center;
@@ -32,4 +43,9 @@
 .products-price {
   font-weight: 600;
   background-color: #fafafa;
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  border-radius: 100px;
+  padding: 8px 20px;
+  width: fit-content;
+  margin: 0 auto;
 }
