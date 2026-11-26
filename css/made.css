@@ -35,6 +35,23 @@
 .made-list {
 }
 
+.made-item {
+  display: flex;
+  gap: 8px;
+}
+
 .made-item:not(:last-child) {
   margin-bottom: 24px;
+}
+
+.made-item::before {
+  flex-shrink: 0;
+  content: "";
+  display: block;
+  margin-top: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #4c4c4c;
+  border: 1px solid #eceded;
 }

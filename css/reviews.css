@@ -3,6 +3,7 @@
 }
 
 .reviews-title {
+  margin-bottom: 90px;
 }
 
 .reviews-list {
@@ -12,6 +13,7 @@
 }
 
 .reviews-item {
+  position: relative;
   width: calc((100% - 28px * 2) / 3);
   background-color: #fff;
   margin-bottom: 90px;
@@ -22,6 +24,10 @@
 }
 
 .reviews-avatar {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .reviews-author {
