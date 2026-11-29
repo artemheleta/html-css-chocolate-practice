@@ -1,45 +1,96 @@
 .hero {
-  padding: 0 0 80px;
+  padding: 0 0 40px;
+}
+
+@media only screen and (min-width: 1168px) {
+  .hero {
+    padding: 0 0 80px;
+  }
 }
 
 .hero-wrapper {
-  background-color: rgba(17, 17, 17, 0.4);
+  padding: 390px 20px 20px;
+
   border-radius: 30px;
-  padding: 380px 40px 40px;
-  background-image:
-    linear-gradient(rgba(17, 17, 17, 0.2), rgba(17, 17, 17, 0.8)),
-    url(../images/hero/hero-bg.jpg);
+  background-color: rgba(17, 17, 17, 0.4);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+
+  background-image:
+    linear-gradient(rgba(17, 17, 17, 0.2), rgba(17, 17, 17, 0.8)),
+    image-set(
+      "../images/hero/hero-bg_mob.jpg" 1x,
+      "../images/hero/hero-bg_mob@2x.jpg" 2x
+    );
+}
+
+@media only screen and (min-width: 768px) {
+  .hero-wrapper {
+    background-image:
+      linear-gradient(rgba(17, 17, 17, 0.2), rgba(17, 17, 17, 0.8)),
+      image-set(
+        "../images/hero/hero-bg_tab.jpg" 1x,
+        "../images/hero/hero-bg_tab@2x.jpg" 2x
+      );
+
+    padding: 600px 40px 40px;
+  }
+}
+
+@media only screen and (min-width: 1168px) {
+  .hero-wrapper {
+    padding: 380px 40px 40px;
+
+    background-image:
+      linear-gradient(rgba(17, 17, 17, 0.2), rgba(17, 17, 17, 0.8)),
+      image-set(
+        "../images/hero/hero-bg_desk.jpg" 1x,
+        "../images/hero/hero-bg_desk@2x.jpg" 2x
+      );
+  }
 }
 
 .hero-title {
-  margin-bottom: 32px;
   max-width: 484px;
+  margin-bottom: 32px;
+
   font-weight: 500;
-  font-size: 28px;
+  font-size: 20px;
   line-height: 1.21;
   letter-spacing: -0.03em;
   color: #fff;
 }
 
+@media only screen and (min-width: 768px) {
+  .hero-title {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+}
+
 .hero-controls {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
+  gap: 32px 14px;
 }
 
 .hero-link {
   display: inline-flex;
   align-items: center;
   gap: 14px;
-  margin-left: auto;
   font-weight: 500;
   color: #fff;
 
   transition: 300ms ease-out;
   transition-property: color;
+}
+
+@media only screen and (min-width: 768px) {
+  .hero-link {
+    margin-left: auto;
+  }
 }
 
 .hero-link:hover,
